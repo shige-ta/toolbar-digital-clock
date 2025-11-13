@@ -1,0 +1,32 @@
+﻿# Build / packaging artifacts
+node_modules/
+dist/
+*.zip
+
+# 個人情報・資格情報が入りやすいパス
+secrets/
+personal/
+notes/private/
+logs/
+
+# 資格情報ファイル
+*.env
+*.secret
+*.secrets
+*.credentials
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.keystore
+
+# 生成される一時ファイル
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS依存ファイル
+.DS_Store
+Thumbs.db

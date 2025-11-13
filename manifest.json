@@ -1,0 +1,28 @@
+﻿{
+  "manifest_version": 3,
+  "name": "アドレスバー時計",
+  "description": "アドレスバー右側の拡張アイコンで現在時刻を表示します。",
+  "version": "0.1.0",
+  "permissions": ["alarms", "storage"],
+  "background": {
+    "service_worker": "service_worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "現在時刻",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
